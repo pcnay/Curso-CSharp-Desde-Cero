@@ -1,2 +1,2 @@
-# Curso-C-Desde-Cero
+# Curso-CSharp-Desde-Cero
 Curso Basico De C#
